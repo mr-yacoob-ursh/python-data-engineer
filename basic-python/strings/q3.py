@@ -7,6 +7,6 @@
 full_name = "CUSTOMER.CSV"
 full_name = "CUSTOMER.CSV".lower()
 extract_csv = full_name[9:]
-last_character = full_name.split(".")[0][-1]
-
+last_character = full_name[-1]
+print(extract_csv)
 print(last_character)
